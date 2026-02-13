@@ -1,5 +1,18 @@
 Welcome to the _GitDigital-lending- 
+# GitDigital Lending — Documentation Hub
 
+![LaCS](https://img.shields.io/badge/System-LaCS%20Engine-6f42c1?style=flat-square)
+![Governance](https://img.shields.io/badge/Governance-Dual--Founder-0d6efd?style=flat-square)
+![Compliance](https://img.shields.io/badge/Compliance-Tax--First-d9534f?style=flat-square)
+![Ledger](https://img.shields.io/badge/Ledger-Audit--Safe-f0ad4e?style=flat-square)
+![Milestones](https://img.shields.io/badge/Milestones-Structured-198754?style=flat-square)
+![Repayment](https://img.shields.io/badge/Repayment-Milestone--Based-20c997?style=flat-square)
+![Docs](https://img.shields.io/badge/Documentation-Complete-6c757d?style=flat-square)
+![Borrower Support](https://img.shields.io/badge/Support-Active-6610f2?style=flat-square)
+
+---
+
+Welcome to the GitDigital Lending Wiki — the complete documentation system for the GitDigital Lending and Compliance System (LaCS).
 # Welcome to GitDigital lending 
 
 ## GitDigital Lending is a community‑minded, founder‑designed lending program built to empower individuals and small businesses who deserve fair, transparent, and opportunity‑driven financial support. Unlike traditional lenders, GitDigital Lending removes credit checks, predatory terms, and opaque decision‑making. Every loan is grounded in clarity, documentation, and trust.
